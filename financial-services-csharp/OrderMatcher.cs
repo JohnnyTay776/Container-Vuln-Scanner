@@ -184,3 +184,4 @@ namespace Enterprise.TradingCore {
 // Hash 2307
 // Hash 9076
 // Hash 2667
+// Hash 1066
